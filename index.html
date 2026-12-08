@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lume — sal de sol, vento e paciência</title>
+  <meta name="description" content="Lume é uma salina artesanal (fictícia) no litoral potiguar. Acompanhe a água do mar virar flor de sal em sessenta dias de sol.">
+  <meta name="theme-color" content="#0B1E27">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B1E27'/%3E%3Ccircle cx='16' cy='18' r='8' fill='%23EDB54D'/%3E%3Crect x='0' y='18' width='32' height='14' fill='%230B1E27'/%3E%3Cpath d='M5 22h22M9 26h14' stroke='%23F3EFE6' stroke-width='1.5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,200..900,0..100;1,9..144,200..900,0..100&family=Instrument+Sans:wght@400..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-hdr="dark">
+  <a class="skip" href="#mare">Pular para o conteúdo</a>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="top" id="top">
+    <a class="brand" href="#topo" aria-label="Lume, voltar ao início">
+      <svg viewBox="0 0 40 24" aria-hidden="true"><circle cx="20" cy="15" r="9"/><rect class="brand-sea" x="0" y="15" width="40" height="9"/><path d="M4 18.5h32M10 21.5h20"/></svg>
+      <span>Lume</span>
+    </a>
+    <nav class="nav" aria-label="Capítulos">
+      <a href="#mare"><i>I</i> Maré</a>
+      <a href="#evaporacao"><i>II</i> Sol</a>
+      <a href="#flor"><i>III</i> Flor</a>
+      <a href="#colheita"><i>IV</i> Colheita</a>
+      <a href="#sais"><i>V</i> Sais</a>
+    </nav>
+    <div class="mini-gauge" aria-hidden="true"><b data-be-out>3,5</b><span>°Bé</span></div>
+    <a class="cta" href="#visita">Encomendar</a>
+  </header>
+
+  <!-- Densímetro fixo: mostra a salinidade conforme a rolagem -->
+  <aside class="gauge" aria-hidden="true">
+    <div class="gauge-scale">
+      <span style="--v:0">0</span><span style="--v:10">10</span><span style="--v:20">20</span><span style="--v:30">30</span>
+      <i class="gauge-mark gauge-mark--salt" style="--v:25.7"></i>
+      <i class="gauge-fill"></i>
+      <i class="gauge-dot"></i>
+    </div>
+    <div class="gauge-read">
+      <b data-be-out>3,5</b><span>°Bé</span>
+      <em data-stage-out>água do mar</em>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="topo" data-tone="dark">
+      <svg class="hero-scene" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#07131A"/>
+            <stop offset=".55" stop-color="#132C37"/>
+            <stop offset="1" stop-color="#4A5A5C"/>
+          </linearGradient>
+          <radialGradient id="glow" cx=".5" cy="1" r=".6">
+            <stop offset="0" stop-color="#EDB54D" stop-opacity=".55"/>
+            <stop offset=".4" stop-color="#D9776A" stop-opacity=".18"/>
+            <stop offset="1" stop-color="#D9776A" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="seaG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#16394A"/>
+            <stop offset="1" stop-color="#091A22"/>
+          </linearGradient>
+        </defs>
+        <rect width="1600" height="640" fill="url(#sky)"/>
+        <rect class="hero-glow" x="200" y="300" width="1200" height="340" fill="url(#glow)"/>
+        <circle class="hero-sun" cx="1080" cy="640" r="92" fill="#EDB54D"/>
+        <rect y="640" width="1600" height="360" fill="url(#seaG)"/>
+        <g class="hero-glint" stroke="#EDB54D" stroke-linecap="round"></g>
+        <g class="hero-waves" fill="none" stroke="#F3EFE6" stroke-linecap="round"></g>
+        <line x1="0" x2="1600" y1="640" y2="640" stroke="#F3EFE6" stroke-opacity=".35"/>
+      </svg>
+
+      <div class="hero-copy">
+        <p class="eyebrow reveal">Salina artesanal · Coroa Branca, RN</p>
+        <h1 class="hero-title" aria-label="O mar, devagar, vira sal.">
+          <span class="ln"><span>O mar,</span></span>
+          <span class="ln ln--i"><span><em>devagar,</em></span></span>
+          <span class="ln ln--r"><span>vira sal.</span></span>
+        </h1>
+      </div>
+
+      <div class="hero-foot">
+        <p class="hero-lede reveal">Lume colhe flor de sal à mão, com sol, vento e nenhuma pressa. Role a página e acompanhe sessenta dias de evaporação até o primeiro cristal.</p>
+        <a class="hero-scroll" href="#mare"><span>Role para evaporar</span><svg viewBox="0 0 12 28" aria-hidden="true"><path d="M6 0v26M1 21l5 5 5-5"/></svg></a>
+      </div>
+    </section>
+
+    <!-- ============ I · MARÉ ============ -->
+    <section class="ch mare" id="mare" data-tone="dark">
+      <div class="ch-head">
+        <span class="ch-num reveal">I</span>
+        <p class="ch-kicker reveal">Captação</p>
+      </div>
+      <div class="mare-grid">
+        <h2 class="ch-title reveal">A maré cheia abre <em>as comportas.</em></h2>
+        <div class="mare-text reveal">
+          <p>Duas vezes por mês, na lua nova e na lua cheia, a maré sobe alto o bastante para passar por cima da cota da comporta. É nessas horas que a salina bebe.</p>
+          <p>A água entra num reservatório largo e começa uma viagem lenta por tanques cada vez mais rasos. Não há bomba que apresse o sol.</p>
+        </div>
+      </div>
+
+      <figure class="tide reveal" aria-labelledby="tide-cap">
+        <div class="tide-scroll"><svg class="tide-svg" viewBox="0 0 1200 380" preserveAspectRatio="none" role="img" aria-label="Gráfico da altura da maré ao longo de um mês, com picos acima da cota da comporta perto da lua nova e da lua cheia."></svg></div>
+        <figcaption id="tide-cap"><span>Altura da maré ao longo de 30 dias</span><span class="tide-key"><i></i> acima da cota: a comporta abre</span></figcaption>
+      </figure>
+
+      <dl class="facts">
+        <div class="reveal"><dt>35<small>g</small></dt><dd>de sal em cada litro de água do mar</dd></div>
+        <div class="reveal"><dt>3,5<small>°Bé</small></dt><dd>graus Baumé, a medida do salineiro para a densidade da salmoura</dd></div>
+        <div class="reveal"><dt>60<small>dias</small></dt><dd>da comporta ao cristal, se o tempo ajudar</dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ II · EVAPORAÇÃO (sticky) ============ -->
+    <section class="evap" id="evaporacao" data-tone="light" data-be-from="3.5" data-be-to="25.7" data-be-mode="sticky">
+      <div class="evap-stick">
+        <div class="evap-info">
+          <div class="ch-head">
+            <span class="ch-num">II</span>
+            <p class="ch-kicker">Evaporação</p>
+          </div>
+          <p class="evap-day"><span>Dia</span> <b data-day-out>01</b><span class="evap-of">/ 60</span></p>
+          <div class="evap-steps">
+            <article class="evap-step is-on">
+              <h2>O sol trabalha <em>de graça.</em></h2>
+              <p>A água passa de tanque em tanque por gravidade. Cada um é mais raso que o anterior; o sol e o vento nordeste levam a água e deixam o sal.</p>
+            </article>
+            <article class="evap-step">
+              <h2>Quanto mais sal, <em>mais verde.</em></h2>
+              <p>Entre 5 e 12 °Bé a salmoura turva e esverdeia. A vida que vive ali muda conforme a água engrossa.</p>
+            </article>
+            <article class="evap-step">
+              <h2>O gesso fica <em>no fundo.</em></h2>
+              <p>Por volta de 16 °Bé, o sulfato de cálcio se deposita nos tanques do meio. O que chega ao fim é um sal mais limpo.</p>
+            </article>
+            <article class="evap-step">
+              <h2>A água <em>fica rosa.</em></h2>
+              <p>Uma microalga, a <i>Dunaliella salina</i>, se protege do sol forte produzindo betacaroteno. É ela que pinta os tanques de rosa visto do alto.</p>
+            </article>
+            <article class="evap-step">
+              <h2>25,7 °Bé: <em>o sal aparece.</em></h2>
+              <p>Saturada, a salmoura chega aos cristalizadores. Daqui em diante, cada grama de água que evapora deixa um grama a mais de cristal.</p>
+            </article>
+          </div>
+          <ol class="evap-dots" aria-hidden="true"><li class="is-on"></li><li></li><li></li><li></li><li></li></ol>
+        </div>
+        <figure class="evap-map">
+          <svg class="pans" viewBox="0 0 1000 1000" role="img" aria-label="Vista aérea dos tanques da salina. Conforme a rolagem, a água preenche os tanques em sequência e muda de azul para verde, rosa e, no fim, branco de sal."></svg>
+          <figcaption>
+            <span>Vista aérea · 34 tanques</span>
+            <span class="legend"><i style="--c:#2F6E86"></i>mar <i style="--c:#8DA77B"></i>salmoura <i style="--c:#E09A96"></i>saturada <i style="--c:#FBF8F2"></i>sal</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ III · FLOR (interativo) ============ -->
+    <section class="flor" id="flor" data-tone="light" data-be-from="25.7" data-be-to="28">
+      <div class="flor-head">
+        <div class="ch-head">
+          <span class="ch-num reveal">III</span>
+          <p class="ch-kicker reveal">Cristalização</p>
+        </div>
+        <h2 class="ch-title reveal">A flor só nasce <em>sem vento.</em></h2>
+        <p class="flor-lede reveal">Em tardes quentes e paradas, cristais ocos se formam na pele da água e boiam presos pela tensão superficial. Uma brisa basta para afundá-los. <strong>Experimente:</strong> mexa o cursor (ou arraste o dedo) para ventar; fique parado para a flor crescer.</p>
+      </div>
+      <div class="flor-stage reveal">
+        <canvas class="flor-canvas" aria-label="Superfície de um cristalizador. Cristais de flor de sal crescem quando não há movimento e afundam quando há vento." role="img"></canvas>
+        <div class="flor-hud" aria-live="polite">
+          <div><span>Vento</span><b data-wind>0,0</b><small>m/s</small></div>
+          <div><span>Cristais</span><b data-count>0</b></div>
+          <div class="flor-state"><span>Superfície</span><b data-state>calmaria</b></div>
+        </div>
+        <button class="flor-gust" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h8"/></svg>Soprar</button>
+      </div>
+    </section>
+
+    <!-- ============ IV · COLHEITA (horizontal) ============ -->
+    <section class="harvest" id="colheita" data-tone="dark">
+      <div class="harvest-stick">
+        <div class="harvest-sky" aria-hidden="true"><i class="harvest-sun"></i></div>
+        <div class="harvest-head">
+          <div class="ch-head">
+            <span class="ch-num">IV</span>
+            <p class="ch-kicker">Colheita</p>
+          </div>
+          <h2 class="ch-title">Uma manhã, <em>cinco horas.</em></h2>
+          <div class="harvest-clock" aria-hidden="true"><b data-clock>04:40</b></div>
+        </div>
+        <ol class="harvest-track">
+          <li class="hv" data-time="04:40">
+            <svg viewBox="0 0 300 180" aria-hidden="true"><path d="M0 130h300M30 146h90M150 146h120M60 160h60M180 160h70"/><path class="st" d="M40 40l4 4m0-4l-4 4M120 22l3 3m0-3l-3 3M210 52l4 4m0-4l-4 4M260 18l3 3m0-3l-3 3M88 78l3 3m0-3l-3 3"/><circle cx="230" cy="95" r="11"/><path d="M226 88a11 11 0 0 0 0 14"/></svg>
+            <time>04:40</time>
+            <h3>Ainda escuro</h3>
+            <p>A colheita começa antes do sol. O vento da madrugada é fraco e a superfície dos cristalizadores está parada como vidro.</p>
+          </li>
+          <li class="hv" data-time="05:15">
+            <svg viewBox="0 0 300 180" aria-hidden="true"><path d="M0 140h300M20 156h110M170 156h110"/><path d="M60 20L188 128" stroke-width="3"/><path d="M168 146l44-34" stroke-width="6"/><path class="sq" d="M226 130h8v8h-8zM244 128h6v6h-6zM258 132h7v7h-7zM272 129h5v5h-5z"/></svg>
+            <time>05:15</time>
+            <h3>O rodo</h3>
+            <p>Com um rodo de madeira de cabo longo, o salineiro puxa só a película de cima. É ali, na pele da água, que boia a flor de sal.</p>
+          </li>
+          <li class="hv" data-time="06:30">
+            <svg viewBox="0 0 300 180" aria-hidden="true"><path d="M0 150h300"/><path d="M30 150l40-56 40 56M120 150l50-72 50 72M216 150l32-44 32 44"/><path class="st" d="M62 120h2M78 132h2M70 140h2M160 108h2M176 120h2M168 134h2M184 140h2M150 128h2M244 128h2M254 140h2M238 142h2"/></svg>
+            <time>06:30</time>
+            <h3>Montes</h3>
+            <p>Os cristais escorrem em pequenos montes na borda do tabuleiro. A salmoura que sobra volta para a água. Nada é lavado.</p>
+          </li>
+          <li class="hv" data-time="08:00">
+            <svg viewBox="0 0 300 180" aria-hidden="true"><ellipse cx="150" cy="122" rx="120" ry="34"/><path d="M60 100l180 44M40 116l170 40M90 92l170 40M150 89l-90 66M200 92l-90 66M245 104l-80 54M100 92l-62 44"/><circle cx="235" cy="34" r="16"/></svg>
+            <time>08:00</time>
+            <h3>Peneira</h3>
+            <p>Espalhada em peneiras de palha, a flor seca ao sol por um dia inteiro. Não passa por forno, por moinho nem por aditivo.</p>
+          </li>
+          <li class="hv" data-time="09:30">
+            <svg viewBox="0 0 300 180" aria-hidden="true"><circle cx="150" cy="56" r="26"/><path d="M150 14v-10M150 108v-10M108 56h-10M202 56h-10M120 26l-7-7M180 86l7 7M180 26l7-7M120 86l-7 7"/><path d="M0 150h300M10 160l14-10 14 10 14-10 14 10 14-10 14 10 14-10 14 10 14-10 14 10 14-10 14 10 14-10 14 10 14-10 14 10 14-10 14 10 14-10 14 10"/></svg>
+            <time>09:30</time>
+            <h3>Recolher</h3>
+            <p>Quando o sol alto endurece a crosta, a colheita termina. Amanhã, se não ventar, tem mais.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ V · SAIS (espécimes) ============ -->
+    <section class="sais" id="sais" data-tone="light">
+      <div class="sais-head">
+        <div class="ch-head">
+          <span class="ch-num reveal">V</span>
+          <p class="ch-kicker reveal">Os sais</p>
+        </div>
+        <h2 class="ch-title reveal">Três formas <em>do mesmo mar.</em></h2>
+        <p class="sais-lede reveal">O mesmo tabuleiro dá cristais diferentes conforme a hora, o vento e a profundidade. A régua mostra o tamanho típico de cada grão.</p>
+      </div>
+
+      <ol class="specimens">
+        <li class="sp reveal" data-min="1" data-max="4">
+          <span class="sp-n">01</span>
+          <div class="sp-art" data-crystal="flor"></div>
+          <div class="sp-body">
+            <h3>Flor</h3>
+            <p class="sp-sci">Cristais ocos de superfície</p>
+            <p>Se formam na pele da água em tardes sem vento. Crocantes, se desfazem na língua depois de um instante.</p>
+            <p class="sp-use"><span>Para terminar</span> peixe grelhado, tomate maduro, chocolate amargo</p>
+          </div>
+          <div class="sp-ruler" aria-label="Grão de 1 a 4 milímetros"></div>
+          <p class="sp-price"><span>Lata 150 g</span><b>R$ 38</b></p>
+        </li>
+        <li class="sp reveal" data-min="3" data-max="9">
+          <span class="sp-n">02</span>
+          <div class="sp-art" data-crystal="lasca"></div>
+          <div class="sp-body">
+            <h3>Lasca</h3>
+            <p class="sp-sci">Lâminas de borda</p>
+            <p>Crescem finas nas margens mornas do cristalizador ao meio-dia. Quebram com os dedos, direto sobre o prato.</p>
+            <p class="sp-use"><span>Para cobrir</span> carnes, pão com manteiga, legumes assados</p>
+          </div>
+          <div class="sp-ruler" aria-label="Grão de 3 a 9 milímetros"></div>
+          <p class="sp-price"><span>Lata 120 g</span><b>R$ 34</b></p>
+        </li>
+        <li class="sp reveal" data-min="2" data-max="6">
+          <span class="sp-n">03</span>
+          <div class="sp-art" data-crystal="grao"></div>
+          <div class="sp-body">
+            <h3>Grão</h3>
+            <p class="sp-sci">Cubos do fundo do tabuleiro</p>
+            <p>O sal grosso que assenta no fundo, puxado no fim da safra e seco ao sol. Sem refino, guarda a umidade do mar.</p>
+            <p class="sp-use"><span>Para cozinhar</span> salmouras, crosta de sal, moedor</p>
+          </div>
+          <div class="sp-ruler" aria-label="Grão de 2 a 6 milímetros"></div>
+          <p class="sp-price"><span>Saco 1 kg</span><b>R$ 22</b></p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ VI · VISITA ============ -->
+    <section class="visita" id="visita" data-tone="light">
+      <div class="visita-grid">
+        <div class="visita-info">
+          <div class="ch-head">
+            <span class="ch-num reveal">VI</span>
+            <p class="ch-kicker reveal">Visita &amp; encomenda</p>
+          </div>
+          <h2 class="ch-title reveal">Venha ver a água <em>virar sal.</em></h2>
+          <p class="reveal">Nas manhãs de sábado da safra, às 5h30, abrimos a salina para grupos de até oito pessoas. São três horas de caminhada entre os tanques, com café na casa do salineiro no fim.</p>
+
+          <figure class="season reveal" aria-labelledby="season-cap">
+            <div class="season-bars" role="img" aria-label="A safra vai de agosto a janeiro, na estação seca. De fevereiro a junho as chuvas param a colheita."></div>
+            <figcaption id="season-cap"><span><i class="k-on"></i>safra · estação seca</span><span><i class="k-off"></i>chuvas · salina descansa</span></figcaption>
+          </figure>
+
+          <address class="addr reveal">
+            <span>Estrada da Coroa, km 4</span>
+            <span>Coroa Branca · Rio Grande do Norte</span>
+          </address>
+        </div>
+
+        <form class="form reveal" novalidate>
+          <fieldset class="form-kind">
+            <legend>Quero</legend>
+            <label><input type="radio" name="kind" value="encomenda" checked><span>Encomendar</span></label>
+            <label><input type="radio" name="kind" value="visita"><span>Visitar</span></label>
+            <label><input type="radio" name="kind" value="restaurante"><span>Fornecer a um restaurante</span></label>
+          </fieldset>
+          <label class="field"><span>Nome</span><input name="nome" autocomplete="name" required></label>
+          <label class="field"><span>E-mail</span><input name="email" type="email" autocomplete="email" required></label>
+          <label class="field"><span>Mensagem</span><textarea name="msg" rows="3" placeholder="Quantas latas, que sábado, para quantas pessoas…"></textarea></label>
+          <button class="btn" type="submit"><span>Enviar ao salineiro</span><svg viewBox="0 0 28 12" aria-hidden="true"><path d="M0 6h26M21 1l5 5-5 5"/></svg></button>
+          <p class="form-note" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="foot" data-tone="dark">
+    <div class="foot-top">
+      <p class="foot-line">Sal feito de sol, vento e paciência.</p>
+      <a class="foot-up" href="#topo">Voltar à maré <svg viewBox="0 0 12 20" aria-hidden="true"><path d="M6 20V2M1 7l5-5 5 5"/></svg></a>
+    </div>
+    <p class="foot-word" aria-hidden="true">Lume</p>
+    <div class="foot-meta">
+      <p>Lume é uma salina fictícia, criada como projeto de portfólio. Pessoas, endereço, preços e datas são inventados.</p>
+      <p>Os valores de salinidade são aproximações didáticas do processo real de salinas solares.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
